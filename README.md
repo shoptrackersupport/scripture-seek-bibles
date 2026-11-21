@@ -36,3 +36,10 @@ Files are in `v1/` as JSON: `[book][chapter][verse]` text, 66 books in the usual
 Licenses: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [CC BY 3.0 BR](https://creativecommons.org/licenses/by/3.0/br/). The texts were only converted to this file format; the wording is unchanged. Under CC BY-SA, these converted files are shared under the same license.
 
 Sources: [eBible.org](https://ebible.org) (via the [BibleNLP eBible corpus](https://github.com/BibleNLP/ebible)) and [seven1m/open-bibles](https://github.com/seven1m/open-bibles).
+
+## v1/notes — verse explanations and cross-references
+
+One file per book (`0.json` = Genesis … `65.json` = Revelation), downloaded by the app the first time someone opens a note in that book.
+
+- `n` — Jamieson-Fausset-Brown Bible Commentary (1871), public domain. From the CrossWire SWORD module "jfb" (via the SOTW historical-commentary-resources snapshots). `{chapter: [[firstVerse, lastVerse, html], …]}`
+- `x` — Treasury of Scripture Knowledge cross-references, public domain (JustVerses.com edition). `{chapter: {verse: [[keyword, "book.chapter.verse …"], …]}}` with 0-based book numbers.
