@@ -43,3 +43,7 @@ One file per book (`0.json` = Genesis … `65.json` = Revelation), downloaded by
 
 - `n` — Jamieson-Fausset-Brown Bible Commentary (1871), public domain. From the CrossWire SWORD module "jfb" (via the SOTW historical-commentary-resources snapshots). `{chapter: [[firstVerse, lastVerse, html], …]}`
 - `x` — Treasury of Scripture Knowledge cross-references, public domain (JustVerses.com edition). `{chapter: {verse: [[keyword, "book.chapter.verse …"], …]}}` with 0-based book numbers.
+
+## tour/v1
+
+Short walkthrough videos of the Scripture Seek app, one per app language (`en.mp4`, `fr.mp4`, …), shown in the app's "Watch the tour". Made by Tanucam from the app's own screens, with public-domain Bible text and synthetic narration.
