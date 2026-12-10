@@ -54,4 +54,4 @@ Short walkthrough videos of the Scripture Seek app, one per app language (`en.mp
 To publish a new tour, commit the videos in a new folder (for example `tour/v2/<lang>.mp4`), then point
 `current.json` at that commit and folder. The app picks it up the next time someone opens the tour, with no app update.
 
-Current: `tour/v4`, a narrated tour of every feature (reading plan, explanations, read-aloud, games, prayers, lock-screen psalm, sharing, settings) ending with a "Why download it?" summary, in all 13 languages.
+Current: `tour/v5`, a narrated tour of every feature (reading plan, church readings, church library, explanations, read-aloud, games, prayers, lock-screen psalm, sharing, settings) ending with a "Why download it?" summary, in all 13 languages.
