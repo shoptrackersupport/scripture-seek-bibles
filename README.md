@@ -47,3 +47,9 @@ One file per book (`0.json` = Genesis … `65.json` = Revelation), downloaded by
 ## tour/v1
 
 Short walkthrough videos of the Scripture Seek app, one per app language (`en.mp4`, `fr.mp4`, …), shown in the app's "Watch the tour". Made by Tanucam from the app's own screens, with public-domain Bible text and synthetic narration.
+
+## App tour videos
+
+`tour/current.json` tells the app which tour videos to play: the commit (`rev`) and folder (`path`).
+To publish a new tour, commit the videos in a new folder (for example `tour/v2/<lang>.mp4`), then point
+`current.json` at that commit and folder. The app picks it up the next time someone opens the tour, with no app update.
