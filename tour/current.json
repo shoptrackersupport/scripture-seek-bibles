@@ -1,5 +1,19 @@
 {
-  "rev": "f406cbc817a0a6c29893c1e3c62062fb9cf6d680",
-  "path": "tour/v1",
-  "langs": ["en","fr","es","pt","de","ru","sw","tl","yo","hi","ko","zh","vi"]
+  "rev": "ca4f5fc9e00a3611b3f9d3d642d251bb5566b83d",
+  "path": "tour/v2",
+  "langs": [
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "sw",
+    "tl",
+    "yo",
+    "hi",
+    "ko",
+    "zh",
+    "vi"
+  ]
 }
